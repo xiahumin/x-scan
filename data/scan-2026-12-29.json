@@ -1,152 +1,23 @@
 {
-  "date": "2026-12-29T07:52:15.965022+08:00",
+  "date": "2026-12-29T12:33:15.790396+08:00",
   "accounts_ok": 5,
-  "posts_total": 28,
+  "posts_total": 15,
   "items": [
     {
       "account": "OpenAI",
-      "posts": [
-        {
-          "id": "2135793003688288338",
-          "url": "https://x.com/OpenAI/status/2135793003688288338",
-          "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
-          "created_at": "Wed Dec 23 17:41:47 +0000 2026",
-          "likes": 19927,
-          "reposts": 1562,
-          "replies": 1650,
-          "views": 4673212
-        },
-        {
-          "id": "2135793213541896601",
-          "url": "https://x.com/OpenAI/status/2135793213541896601",
-          "text": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.",
-          "created_at": "Wed Dec 23 17:42:37 +0000 2026",
-          "likes": 710,
-          "reposts": 29,
-          "replies": 20,
-          "views": 142656
-        },
-        {
-          "id": "2135793251282260248",
-          "url": "https://x.com/OpenAI/status/2135793251282260248",
-          "text": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.\n\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.\n\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
-          "created_at": "Wed Dec 23 17:42:46 +0000 2026",
-          "likes": 684,
-          "reposts": 28,
-          "replies": 34,
-          "views": 122422
-        },
-        {
-          "id": "2135495906405532006",
-          "url": "https://x.com/OpenAI/status/2135495906405532006",
-          "text": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://openai.com/index/next-generation-game-development/",
-          "created_at": "Tue Dec 22 22:01:14 +0000 2026",
-          "likes": 9744,
-          "reposts": 583,
-          "replies": 878,
-          "views": 1112189
-        },
-        {
-          "id": "2135496491523535063",
-          "url": "https://x.com/OpenAI/status/2135496491523535063",
-          "text": "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.\n\nYou begin the game as a tiny stapler, looking for the next bigger thing to turn into until you swallow the house you started in.\n\nDownload Bite Size Town → https://openai.com/index/next-generation-game-development/#play-bite-size-town",
-          "created_at": "Tue Dec 22 22:03:33 +0000 2026",
-          "likes": 558,
-          "reposts": 24,
-          "replies": 27,
-          "views": 170392
-        },
-        {
-          "id": "2135496525019255147",
-          "url": "https://x.com/OpenAI/status/2135496525019255147",
-          "text": "How would a ferret jump in a spacesuit? How would bubbles swim?\n\nWe used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.\n\nWe’re opening the first round of OpenAI Voyager, our early access program, to studios to register their interest: https://openai.com/form/voyager/",
-          "created_at": "Tue Dec 22 22:03:41 +0000 2026",
-          "likes": 258,
-          "reposts": 7,
-          "replies": 21,
-          "views": 93578
-        },
-        {
-          "id": "2135466129850249397",
-          "url": "https://x.com/OpenAI/status/2135466129850249397",
-          "text": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/",
-          "created_at": "Tue Dec 22 20:02:55 +0000 2026",
-          "likes": 11190,
-          "reposts": 1034,
-          "replies": 496,
-          "views": 2733120
-        },
-        {
-          "id": "2135466171248025862",
-          "url": "https://x.com/OpenAI/status/2135466171248025862",
-          "text": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.\n\nUse Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.",
-          "created_at": "Tue Dec 22 20:03:04 +0000 2026",
-          "likes": 373,
-          "reposts": 19,
-          "replies": 10,
-          "views": 140828
-        },
-        {
-          "id": "2135466216458469736",
-          "url": "https://x.com/OpenAI/status/2135466216458469736",
-          "text": "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history.\n\nWatch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation.",
-          "created_at": "Tue Dec 22 20:03:15 +0000 2026",
-          "likes": 289,
-          "reposts": 15,
-          "replies": 12,
-          "views": 122341
-        },
-        {
-          "id": "2135455971493441626",
-          "url": "https://x.com/OpenAI/status/2135455971493441626",
-          "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
-          "created_at": "Tue Dec 22 19:22:33 +0000 2026",
-          "likes": 2908,
-          "reposts": 276,
-          "replies": 422,
-          "views": 766867
-        },
-        {
-          "id": "2135114759423078503",
-          "url": "https://x.com/OpenAI/status/2135114759423078503",
-          "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/",
-          "created_at": "Mon Dec 21 20:46:41 +0000 2026",
-          "likes": 11312,
-          "reposts": 844,
-          "replies": 755,
-          "views": 2165953
-        },
-        {
-          "id": "2135114765362180551",
-          "url": "https://x.com/OpenAI/status/2135114765362180551",
-          "text": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software. \n\nThe model wrote, tested, and installed a firmware patch, then verified the fix on device and drafted a report for disclosure to the vendor.\n\nThat’s the kind of work we want to put within reach of more engineers.",
-          "created_at": "Mon Dec 21 20:46:43 +0000 2026",
-          "likes": 417,
-          "reposts": 24,
-          "replies": 15,
-          "views": 127482
-        },
-        {
-          "id": "2135114767421653372",
-          "url": "https://x.com/OpenAI/status/2135114767421653372",
-          "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released.",
-          "created_at": "Mon Dec 21 20:46:43 +0000 2026",
-          "likes": 308,
-          "reposts": 17,
-          "replies": 15,
-          "views": 136931
-        }
-      ],
+      "posts": [],
       "profile": {
         "screen_name": "OpenAI",
         "name": "OpenAI",
-        "followers": 5789256,
+        "followers": 5790241,
         "following": 4,
         "tweets": 2363,
         "media_count": 844,
         "description": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: http://openai.com/jobs"
       },
-      "errors": []
+      "errors": [
+        "statuses: HTTP Error 500: Internal Server Error"
+      ]
     },
     {
       "account": "AnthropicAI",
@@ -154,14 +25,14 @@
       "profile": {
         "screen_name": "AnthropicAI",
         "name": "Anthropic",
-        "followers": 2179953,
+        "followers": 2180504,
         "following": 2,
         "tweets": 1812,
         "media_count": 678,
         "description": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://claude.ai."
       },
       "errors": [
-        "statuses: HTTP Error 404: Not Found"
+        "statuses: HTTP Error 500: Internal Server Error"
       ]
     },
     {
@@ -172,10 +43,10 @@
           "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
           "text": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves.",
           "created_at": "Thu Dec 24 17:00:26 +0000 2026",
-          "likes": 1285,
+          "likes": 1290,
           "reposts": 106,
-          "replies": 297,
-          "views": 146826
+          "replies": 300,
+          "views": 148298
         },
         {
           "id": "2136146048070357460",
@@ -185,27 +56,27 @@
           "likes": 53,
           "reposts": 4,
           "replies": 4,
-          "views": 39864
+          "views": 40441
         },
         {
           "id": "2135813347052536029",
           "url": "https://x.com/GoogleDeepMind/status/2135813347052536029",
           "text": "In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, design potential new medicines, and study human DNA. 🧵",
           "created_at": "Wed Dec 23 19:02:38 +0000 2026",
-          "likes": 2061,
-          "reposts": 180,
-          "replies": 150,
-          "views": 167565
+          "likes": 2065,
+          "reposts": 181,
+          "replies": 152,
+          "views": 169255
         },
         {
           "id": "2135813361484836907",
           "url": "https://x.com/GoogleDeepMind/status/2135813361484836907",
           "text": "Antigravity also helped biologists scan millions of uncharacterized proteins to spot promising antimicrobial candidates for lab testing drug-resistant bacteria → https://goo.gle/4u5g1Ye",
           "created_at": "Wed Dec 23 19:02:41 +0000 2026",
-          "likes": 78,
+          "likes": 79,
           "reposts": 2,
           "replies": 3,
-          "views": 23279
+          "views": 23329
         },
         {
           "id": "2135813364668571932",
@@ -215,17 +86,17 @@
           "likes": 80,
           "reposts": 1,
           "replies": 7,
-          "views": 22245
+          "views": 22301
         },
         {
           "id": "2135754506176516497",
           "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
           "text": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.\n\nGemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court.",
           "created_at": "Wed Dec 23 15:08:49 +0000 2026",
-          "likes": 1665,
+          "likes": 1666,
           "reposts": 109,
           "replies": 210,
-          "views": 166540
+          "views": 167086
         },
         {
           "id": "2135068580584509559",
@@ -235,77 +106,77 @@
           "likes": 1176,
           "reposts": 121,
           "replies": 65,
-          "views": 1050170
+          "views": 1050997
         },
         {
           "id": "2135379373309960493",
           "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
           "text": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://goo.gle/3XUtmGP",
           "created_at": "Tue Dec 22 14:18:10 +0000 2026",
-          "likes": 804,
+          "likes": 807,
           "reposts": 96,
-          "replies": 346,
-          "views": 89205
+          "replies": 348,
+          "views": 89543
         },
         {
           "id": "2135024154571051032",
           "url": "https://x.com/pushmeet/status/2135024154571051032",
           "text": "When historians look back at this period, I believe 2026 will be seen as the beginning of AI-powered scientific acceleration. \n\nI've shared my reflections on our team's biggest scientific discoveries this year @GoogleDeepMind, the path ahead for AI and Science and why it is important to make sure these breakthroughs benefit everyone.\n\nRead here: \nhttps://x.com/pushmeet/status/2135022362072326608",
           "created_at": "Mon Dec 21 14:46:39 +0000 2026",
-          "likes": 594,
+          "likes": 595,
           "reposts": 65,
           "replies": 16,
-          "views": 49569
+          "views": 49598
         },
         {
           "id": "2135015329130844295",
           "url": "https://x.com/GoogleDeepMind/status/2135015329130844295",
           "text": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-source simulation tools, scientists are using Gemini models in @Antigravity to analyze data, write code, and speed up their work. 🧵",
           "created_at": "Mon Dec 21 14:11:35 +0000 2026",
-          "likes": 1970,
+          "likes": 1971,
           "reposts": 193,
           "replies": 200,
-          "views": 151864
+          "views": 152101
         },
         {
           "id": "2135015341571125558",
           "url": "https://x.com/GoogleDeepMind/status/2135015341571125558",
           "text": "In the wet lab, we designed and tested 800+ new enzymes - from breaking down toxic plastic additives to taking early steps toward faster carbon-capturing proteins.",
           "created_at": "Mon Dec 21 14:11:38 +0000 2026",
-          "likes": 88,
+          "likes": 89,
           "reposts": 8,
           "replies": 5,
-          "views": 18920
+          "views": 18932
         },
         {
           "id": "2135015344989261907",
           "url": "https://x.com/GoogleDeepMind/status/2135015344989261907",
           "text": "Over 10,000 academic and nonprofit researchers are already using Gemini models in @Antigravity across theory, computation, clinical studies, and more.\n\nFind out more → https://goo.gle/49nTGf2",
           "created_at": "Mon Dec 21 14:11:39 +0000 2026",
-          "likes": 74,
+          "likes": 75,
           "reposts": 4,
           "replies": 3,
-          "views": 16801
+          "views": 16810
         },
         {
           "id": "2134045838598893973",
           "url": "https://x.com/GoogleDeepMind/status/2134045838598893973",
           "text": "The pelican has a QA team now.\n\n25 Gemini Helium subagents in Google @Antigravity played this game and flagged bugs for Gemini Neon to fix.",
           "created_at": "Fri Dec 18 21:59:11 +0000 2026",
-          "likes": 1013,
+          "likes": 1014,
           "reposts": 71,
           "replies": 211,
-          "views": 132384
+          "views": 132523
         },
         {
           "id": "2133963958016999919",
           "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
           "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
           "created_at": "Fri Dec 18 16:33:49 +0000 2026",
-          "likes": 15262,
-          "reposts": 1322,
+          "likes": 15263,
+          "reposts": 1321,
           "replies": 614,
-          "views": 2240136
+          "views": 2240771
         },
         {
           "id": "2133963961175314607",
@@ -315,19 +186,21 @@
           "likes": 625,
           "reposts": 34,
           "replies": 24,
-          "views": 104692
+          "views": 104778
         }
       ],
       "profile": {
         "screen_name": "GoogleDeepMind",
         "name": "Google DeepMind",
-        "followers": 1697800,
+        "followers": 1698091,
         "following": 265,
         "tweets": 4713,
         "media_count": 2074,
         "description": "The engine room of @Google. Building AI safely and responsibly to solve the world’s most complex problems. Join us: https://deepmind.google/careers/"
       },
-      "errors": []
+      "errors": [
+        "profile: HTTP Error 404: Not Found"
+      ]
     },
     {
       "account": "SpaceXAI",
@@ -354,7 +227,7 @@
       "profile": {
         "screen_name": "deepseek_ai",
         "name": "DeepSeek",
-        "followers": 1266610,
+        "followers": 1266725,
         "following": 1,
         "tweets": 203,
         "media_count": 122,
