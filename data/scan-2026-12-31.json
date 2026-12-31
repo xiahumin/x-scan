@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-31T11:24:48.710859+08:00",
+  "accounts_ok": 2,
+  "posts_total": 0,
+  "items": [
+    {
+      "account": "OpenAI",
+      "posts": [],
+      "profile": {
+        "screen_name": "OpenAI",
+        "name": "OpenAI",
+        "followers": 5799534,
+        "following": 4,
+        "tweets": 2363,
+        "media_count": 844,
+        "description": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: http://openai.com/jobs"
+      },
+      "errors": [
+        "statuses: HTTP Error 500: Internal Server Error"
+      ]
+    },
+    {
+      "account": "AnthropicAI",
+      "posts": [],
+      "profile": null,
+      "errors": [
+        "statuses: HTTP Error 404: Not Found",
+        "profile: HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "account": "GoogleDeepMind",
+      "posts": [],
+      "profile": null,
+      "errors": [
+        "statuses: HTTP Error 404: Not Found",
+        "profile: HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "account": "SpaceXAI",
+      "posts": [],
+      "profile": {
+        "screen_name": "xai",
+        "name": "xAI",
+        "followers": 0,
+        "following": 0,
+        "tweets": 0,
+        "media_count": 0,
+        "description": "Now at @SpaceXAI"
+      },
+      "errors": [
+        "statuses: HTTP Error 404: Not Found",
+        "profile: HTTP Error 404: Not Found",
+        "statuses: HTTP Error 404: Not Found"
+      ],
+      "fallback_from": "xai"
+    },
+    {
+      "account": "deepseek_ai",
+      "posts": [],
+      "profile": null,
+      "errors": [
+        "statuses: HTTP Error 404: Not Found",
+        "profile: HTTP Error 404: Not Found"
+      ]
+    }
+  ]
+}
