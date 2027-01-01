@@ -1,0 +1,656 @@
+{
+  "date": "2027-01-01T11:30:41.146069+08:00",
+  "accounts_ok": 5,
+  "posts_total": 57,
+  "items": [
+    {
+      "account": "OpenAI",
+      "posts": [
+        {
+          "id": "2135793003688288338",
+          "url": "https://x.com/OpenAI/status/2135793003688288338",
+          "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+          "created_at": "Wed Dec 23 17:41:47 +0000 2026",
+          "likes": 20118,
+          "reposts": 1584,
+          "replies": 1743,
+          "views": 4891669
+        },
+        {
+          "id": "2135793213541896601",
+          "url": "https://x.com/OpenAI/status/2135793213541896601",
+          "text": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.",
+          "created_at": "Wed Dec 23 17:42:37 +0000 2026",
+          "likes": 717,
+          "reposts": 29,
+          "replies": 22,
+          "views": 150278
+        },
+        {
+          "id": "2135793251282260248",
+          "url": "https://x.com/OpenAI/status/2135793251282260248",
+          "text": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.\n\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.\n\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
+          "created_at": "Wed Dec 23 17:42:46 +0000 2026",
+          "likes": 692,
+          "reposts": 28,
+          "replies": 38,
+          "views": 128452
+        },
+        {
+          "id": "2135495906405532006",
+          "url": "https://x.com/OpenAI/status/2135495906405532006",
+          "text": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://openai.com/index/next-generation-game-development/",
+          "created_at": "Tue Dec 22 22:01:14 +0000 2026",
+          "likes": 9785,
+          "reposts": 593,
+          "replies": 914,
+          "views": 1148468
+        },
+        {
+          "id": "2135496491523535063",
+          "url": "https://x.com/OpenAI/status/2135496491523535063",
+          "text": "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.\n\nYou begin the game as a tiny stapler, looking for the next bigger thing to turn into until you swallow the house you started in.\n\nDownload Bite Size Town → https://openai.com/index/next-generation-game-development/#play-bite-size-town",
+          "created_at": "Tue Dec 22 22:03:33 +0000 2026",
+          "likes": 557,
+          "reposts": 25,
+          "replies": 27,
+          "views": 173038
+        },
+        {
+          "id": "2135496525019255147",
+          "url": "https://x.com/OpenAI/status/2135496525019255147",
+          "text": "How would a ferret jump in a spacesuit? How would bubbles swim?\n\nWe used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.\n\nWe’re opening the first round of OpenAI Voyager, our early access program, to studios to register their interest: https://openai.com/form/voyager/",
+          "created_at": "Tue Dec 22 22:03:41 +0000 2026",
+          "likes": 260,
+          "reposts": 7,
+          "replies": 22,
+          "views": 95716
+        },
+        {
+          "id": "2135466129850249397",
+          "url": "https://x.com/OpenAI/status/2135466129850249397",
+          "text": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/",
+          "created_at": "Tue Dec 22 20:02:55 +0000 2026",
+          "likes": 11216,
+          "reposts": 1035,
+          "replies": 508,
+          "views": 2763252
+        },
+        {
+          "id": "2135466171248025862",
+          "url": "https://x.com/OpenAI/status/2135466171248025862",
+          "text": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.\n\nUse Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue.",
+          "created_at": "Tue Dec 22 20:03:04 +0000 2026",
+          "likes": 375,
+          "reposts": 19,
+          "replies": 10,
+          "views": 142658
+        },
+        {
+          "id": "2135466216458469736",
+          "url": "https://x.com/OpenAI/status/2135466216458469736",
+          "text": "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history.\n\nWatch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation.",
+          "created_at": "Tue Dec 22 20:03:15 +0000 2026",
+          "likes": 289,
+          "reposts": 15,
+          "replies": 12,
+          "views": 123897
+        },
+        {
+          "id": "2135455971493441626",
+          "url": "https://x.com/OpenAI/status/2135455971493441626",
+          "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
+          "created_at": "Tue Dec 22 19:22:33 +0000 2026",
+          "likes": 2910,
+          "reposts": 276,
+          "replies": 430,
+          "views": 783303
+        },
+        {
+          "id": "2135114759423078503",
+          "url": "https://x.com/OpenAI/status/2135114759423078503",
+          "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/",
+          "created_at": "Mon Dec 21 20:46:41 +0000 2026",
+          "likes": 11305,
+          "reposts": 844,
+          "replies": 757,
+          "views": 2205783
+        },
+        {
+          "id": "2135114765362180551",
+          "url": "https://x.com/OpenAI/status/2135114765362180551",
+          "text": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software. \n\nThe model wrote, tested, and installed a firmware patch, then verified the fix on device and drafted a report for disclosure to the vendor.\n\nThat’s the kind of work we want to put within reach of more engineers.",
+          "created_at": "Mon Dec 21 20:46:43 +0000 2026",
+          "likes": 416,
+          "reposts": 24,
+          "replies": 15,
+          "views": 128559
+        },
+        {
+          "id": "2135114767421653372",
+          "url": "https://x.com/OpenAI/status/2135114767421653372",
+          "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released.",
+          "created_at": "Mon Dec 21 20:46:43 +0000 2026",
+          "likes": 308,
+          "reposts": 17,
+          "replies": 15,
+          "views": 138168
+        }
+      ],
+      "profile": {
+        "screen_name": "OpenAI",
+        "name": "OpenAI",
+        "followers": 5803514,
+        "following": 4,
+        "tweets": 2363,
+        "media_count": 844,
+        "description": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: http://openai.com/jobs"
+      },
+      "errors": []
+    },
+    {
+      "account": "AnthropicAI",
+      "posts": [
+        {
+          "id": "2138823724597948788",
+          "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+          "text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.\n\nHere's what you can expect from us over the next few days and weeks:\n\n- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.\n- We’re auditing all our vendor relationships right now, and will report any findings.\n- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.\n- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.\n\nIt’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.",
+          "created_at": "Fri Jan 01 02:24:48 +0000 2027",
+          "likes": 4126,
+          "reposts": 363,
+          "replies": 2228,
+          "views": 577672
+        },
+        {
+          "id": "2138823726552809906",
+          "url": "https://x.com/AnthropicAI/status/2138823726552809906",
+          "text": "See the following Help Center articles for more details on the two incidents:\n\nRemoving a fraud prevention test from Claude: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n\nChat titles and location data erroneously shared with our fraud prevention provider: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "created_at": "Fri Jan 01 02:24:48 +0000 2027",
+          "likes": 170,
+          "reposts": 16,
+          "replies": 33,
+          "views": 84998
+        },
+        {
+          "id": "2135847190467641383",
+          "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+          "text": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://www.anthropic.com/research/tools-for-a-golden-library",
+          "created_at": "Wed Dec 23 21:17:06 +0000 2026",
+          "likes": 3984,
+          "reposts": 441,
+          "replies": 863,
+          "views": 646500
+        },
+        {
+          "id": "2135433803820892562",
+          "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+          "text": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "created_at": "Tue Dec 22 17:54:27 +0000 2026",
+          "likes": 5908,
+          "reposts": 552,
+          "replies": 647,
+          "views": 890396
+        },
+        {
+          "id": "2135163825662177436",
+          "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+          "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://www.anthropic.com/news/piloting-a-speed-limit",
+          "created_at": "Tue Dec 22 00:01:40 +0000 2026",
+          "likes": 4465,
+          "reposts": 345,
+          "replies": 856,
+          "views": 1194035
+        },
+        {
+          "id": "2135163826941436372",
+          "url": "https://x.com/AnthropicAI/status/2135163826941436372",
+          "text": "Our aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://www.anthropic.com/research/ai-changing-ai-research",
+          "created_at": "Tue Dec 22 00:01:40 +0000 2026",
+          "likes": 677,
+          "reposts": 49,
+          "replies": 136,
+          "views": 268632
+        },
+        {
+          "id": "2135097431272693850",
+          "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+          "text": "Claude Opus 5.6 and Sonnet 5.6 are here:",
+          "created_at": "Mon Dec 21 19:37:50 +0000 2026",
+          "likes": 19777,
+          "reposts": 1347,
+          "replies": 1074,
+          "views": 1038525
+        },
+        {
+          "id": "2135070130212159638",
+          "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+          "text": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.\n\nRead more here: https://www.anthropic.com/research/aligning-claude",
+          "created_at": "Mon Dec 21 17:49:21 +0000 2026",
+          "likes": 4053,
+          "reposts": 367,
+          "replies": 706,
+          "views": 636847
+        },
+        {
+          "id": "2133985631860846733",
+          "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+          "text": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/research/progress-on-flashprove",
+          "created_at": "Fri Dec 18 17:59:56 +0000 2026",
+          "likes": 5297,
+          "reposts": 401,
+          "replies": 671,
+          "views": 1012683
+        },
+        {
+          "id": "2133985633127514548",
+          "url": "https://x.com/AnthropicAI/status/2133985633127514548",
+          "text": "Find the open-source research prototype here: https://www.github.com/anthropics/FlashProve",
+          "created_at": "Fri Dec 18 17:59:57 +0000 2026",
+          "likes": 512,
+          "reposts": 28,
+          "replies": 63,
+          "views": 208666
+        },
+        {
+          "id": "2133985634301911250",
+          "url": "https://x.com/AnthropicAI/status/2133985634301911250",
+          "text": "And read our original post below: https://x.com/AnthropicAI/status/2117710942826123294",
+          "created_at": "Fri Dec 18 17:59:57 +0000 2026",
+          "likes": 178,
+          "reposts": 3,
+          "replies": 6,
+          "views": 89097
+        },
+        {
+          "id": "2133613460378243115",
+          "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+          "text": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://www.anthropic.com/conjectures",
+          "created_at": "Thu Dec 17 17:21:04 +0000 2026",
+          "likes": 29118,
+          "reposts": 4040,
+          "replies": 1589,
+          "views": 7940095
+        },
+        {
+          "id": "2133613477864284239",
+          "url": "https://x.com/AnthropicAI/status/2133613477864284239",
+          "text": "Our scientists have been impressed with the sheer quality of the conjectures: one remarked they’d be lucky to come up with a handful of similarly good ideas in a year.\n\nWe look forward to working with scientists around the world to see what this first set of conjectures yields.",
+          "created_at": "Thu Dec 17 17:21:08 +0000 2026",
+          "likes": 819,
+          "reposts": 26,
+          "replies": 20,
+          "views": 247646
+        },
+        {
+          "id": "2133613684727615524",
+          "url": "https://x.com/AnthropicAI/status/2133613684727615524",
+          "text": "Listen to our Inside Anthropic podcast episode about Claude Conjectures:\n\nhttps://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+          "created_at": "Thu Dec 17 17:21:57 +0000 2026",
+          "likes": 559,
+          "reposts": 28,
+          "replies": 17,
+          "views": 158219
+        }
+      ],
+      "profile": {
+        "screen_name": "AnthropicAI",
+        "name": "Anthropic",
+        "followers": 2189795,
+        "following": 2,
+        "tweets": 1814,
+        "media_count": 678,
+        "description": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://claude.ai."
+      },
+      "errors": []
+    },
+    {
+      "account": "GoogleDeepMind",
+      "posts": [
+        {
+          "id": "2136144985380864079",
+          "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+          "text": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves.",
+          "created_at": "Thu Dec 24 17:00:26 +0000 2026",
+          "likes": 1329,
+          "reposts": 110,
+          "replies": 334,
+          "views": 165283
+        },
+        {
+          "id": "2136146048070357460",
+          "url": "https://x.com/GoogleDeepMind/status/2136146048070357460",
+          "text": "@antigravity Find out more ↓ https://goo.gle/4uldObm",
+          "created_at": "Thu Dec 24 17:04:40 +0000 2026",
+          "likes": 64,
+          "reposts": 4,
+          "replies": 4,
+          "views": 48256
+        },
+        {
+          "id": "2135813347052536029",
+          "url": "https://x.com/GoogleDeepMind/status/2135813347052536029",
+          "text": "In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, design potential new medicines, and study human DNA. 🧵",
+          "created_at": "Wed Dec 23 19:02:38 +0000 2026",
+          "likes": 2113,
+          "reposts": 185,
+          "replies": 176,
+          "views": 193107
+        },
+        {
+          "id": "2135813361484836907",
+          "url": "https://x.com/GoogleDeepMind/status/2135813361484836907",
+          "text": "Antigravity also helped biologists scan millions of uncharacterized proteins to spot promising antimicrobial candidates for lab testing drug-resistant bacteria → https://goo.gle/4u5g1Ye",
+          "created_at": "Wed Dec 23 19:02:41 +0000 2026",
+          "likes": 80,
+          "reposts": 2,
+          "replies": 4,
+          "views": 23993
+        },
+        {
+          "id": "2135813364668571932",
+          "url": "https://x.com/GoogleDeepMind/status/2135813364668571932",
+          "text": "In genomics, connecting AlphaGenome Atlas - a map of 9 billion possible single-letter DNA changes - with Antigravity enabled scientists to prioritize the genetic changes to study next → https://goo.gle/4AMG3Ss",
+          "created_at": "Wed Dec 23 19:02:42 +0000 2026",
+          "likes": 81,
+          "reposts": 1,
+          "replies": 10,
+          "views": 23091
+        },
+        {
+          "id": "2135754506176516497",
+          "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+          "text": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.\n\nGemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court.",
+          "created_at": "Wed Dec 23 15:08:49 +0000 2026",
+          "likes": 1687,
+          "reposts": 109,
+          "replies": 225,
+          "views": 173780
+        },
+        {
+          "id": "2135068580584509559",
+          "url": "https://x.com/Google/status/2135068580584509559",
+          "text": "In a new, joint year-end recap, @demishassabis, @koraykv, and James Manyika look back at our key research breakthroughs from the year:\n\n🧠 Models: We launched new Gemini, Genie, and open @GoogleGemma models for complex coding, world simulation, and reasoning.\n\n⚡ Custom hardware: We built four new eighth-generation TPU systems, and sent TPUs to space with Project Suncatcher.\n\n🔬 Science: We mapped all 166,000+ neurons in a male fruit fly’s brain and mapped the predicted impact of all 9 billion possible single-letter changes in human DNA with AlphaGenome Atlas.\n\n🛡️ Safety: We expanded SynthID, our watermarking tech for AI-generated content, and used AlphaProof Code to verify key security properties of the protocol behind Signal and Google Messages.\n\n🌍 Crisis response: We helped launch three new FireSat satellites to detect wildfires earlier and expanded wildfire boundary tracking in Search and Maps to 34 countries.\n\n🗣️ Languages: Our products now support more than 300 languages across our products, spoken by 86% of the world’s population.",
+          "created_at": "Mon Dec 21 17:43:11 +0000 2026",
+          "likes": 1178,
+          "reposts": 126,
+          "replies": 65,
+          "views": 1061438
+        },
+        {
+          "id": "2135379373309960493",
+          "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+          "text": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://goo.gle/3XUtmGP",
+          "created_at": "Tue Dec 22 14:18:10 +0000 2026",
+          "likes": 821,
+          "reposts": 96,
+          "replies": 364,
+          "views": 94117
+        },
+        {
+          "id": "2135024154571051032",
+          "url": "https://x.com/pushmeet/status/2135024154571051032",
+          "text": "When historians look back at this period, I believe 2026 will be seen as the beginning of AI-powered scientific acceleration. \n\nI've shared my reflections on our team's biggest scientific discoveries this year @GoogleDeepMind, the path ahead for AI and Science and why it is important to make sure these breakthroughs benefit everyone.\n\nRead here: \nhttps://x.com/pushmeet/status/2135022362072326608",
+          "created_at": "Mon Dec 21 14:46:39 +0000 2026",
+          "likes": 596,
+          "reposts": 65,
+          "replies": 16,
+          "views": 49943
+        },
+        {
+          "id": "2135015329130844295",
+          "url": "https://x.com/GoogleDeepMind/status/2135015329130844295",
+          "text": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-source simulation tools, scientists are using Gemini models in @Antigravity to analyze data, write code, and speed up their work. 🧵",
+          "created_at": "Mon Dec 21 14:11:35 +0000 2026",
+          "likes": 1977,
+          "reposts": 193,
+          "replies": 202,
+          "views": 155101
+        },
+        {
+          "id": "2135015341571125558",
+          "url": "https://x.com/GoogleDeepMind/status/2135015341571125558",
+          "text": "In the wet lab, we designed and tested 800+ new enzymes - from breaking down toxic plastic additives to taking early steps toward faster carbon-capturing proteins.",
+          "created_at": "Mon Dec 21 14:11:38 +0000 2026",
+          "likes": 89,
+          "reposts": 8,
+          "replies": 5,
+          "views": 19057
+        },
+        {
+          "id": "2135015344989261907",
+          "url": "https://x.com/GoogleDeepMind/status/2135015344989261907",
+          "text": "Over 10,000 academic and nonprofit researchers are already using Gemini models in @Antigravity across theory, computation, clinical studies, and more.\n\nFind out more → https://goo.gle/49nTGf2",
+          "created_at": "Mon Dec 21 14:11:39 +0000 2026",
+          "likes": 75,
+          "reposts": 4,
+          "replies": 3,
+          "views": 16914
+        },
+        {
+          "id": "2134045838598893973",
+          "url": "https://x.com/GoogleDeepMind/status/2134045838598893973",
+          "text": "The pelican has a QA team now.\n\n25 Gemini Helium subagents in Google @Antigravity played this game and flagged bugs for Gemini Neon to fix.",
+          "created_at": "Fri Dec 18 21:59:11 +0000 2026",
+          "likes": 1012,
+          "reposts": 70,
+          "replies": 213,
+          "views": 135595
+        },
+        {
+          "id": "2133963958016999919",
+          "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+          "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
+          "created_at": "Fri Dec 18 16:33:49 +0000 2026",
+          "likes": 15258,
+          "reposts": 1320,
+          "replies": 615,
+          "views": 2250481
+        },
+        {
+          "id": "2133963961175314607",
+          "url": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+          "text": "It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.\n\nIn the @GeminiApp, it’s better at multi-step tasks – and is now the default model for the Gemini agent.\n\nRolling out in:\n🔵 The Gemini API\n🔵 @GoogleAIStudio\n🔵 Google @Antigravity\n🔵 Gemini for business via the API\n\nMore details and availability → https://goo.gle/4a3M01z",
+          "created_at": "Fri Dec 18 16:33:50 +0000 2026",
+          "likes": 624,
+          "reposts": 34,
+          "replies": 24,
+          "views": 106257
+        }
+      ],
+      "profile": {
+        "screen_name": "GoogleDeepMind",
+        "name": "Google DeepMind",
+        "followers": 1703024,
+        "following": 265,
+        "tweets": 4713,
+        "media_count": 2074,
+        "description": "The engine room of @Google. Building AI safely and responsibly to solve the world’s most complex problems. Join us: https://deepmind.google/careers/"
+      },
+      "errors": []
+    },
+    {
+      "account": "SpaceXAI",
+      "posts": [],
+      "profile": {
+        "screen_name": "xai",
+        "name": "xAI",
+        "followers": 0,
+        "following": 0,
+        "tweets": 0,
+        "media_count": 0,
+        "description": "Now at @SpaceXAI"
+      },
+      "errors": [
+        "statuses: HTTP Error 404: Not Found",
+        "profile: HTTP Error 404: Not Found",
+        "statuses: HTTP Error 500: Internal Server Error"
+      ],
+      "fallback_from": "xai"
+    },
+    {
+      "account": "deepseek_ai",
+      "posts": [
+        {
+          "id": "2132452693746864478",
+          "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+          "text": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.\n\n1/5",
+          "created_at": "Mon Dec 14 12:28:35 +0000 2026",
+          "likes": 50522,
+          "reposts": 5388,
+          "replies": 2688,
+          "views": 6608988
+        },
+        {
+          "id": "2132452704144458070",
+          "url": "https://x.com/deepseek_ai/status/2132452704144458070",
+          "text": "🔬 Building towards recursive self-improvement\n\nV4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design.\n\nTo measure these capabilities, we built two internal benchmarks:\n🔹 Internal-RSI-Infra-Bench covers distributed parallelism & communication, RL infrastructure, agent harness development, fault-tolerant storage, and failure diagnosis & performance troubleshooting in large-scale clusters.\n🔹 Internal-Ascend-Kernel-Bench specifically evaluates the ability to write complex kernels for Ascend 950DT accelerators.\n\nHere's how V4.1-Flash-1214 performs on these self-training tasks.\n\n4/5",
+          "created_at": "Mon Dec 14 12:28:38 +0000 2026",
+          "likes": 4181,
+          "reposts": 315,
+          "replies": 70,
+          "views": 683836
+        },
+        {
+          "id": "2132452707676094917",
+          "url": "https://x.com/deepseek_ai/status/2132452707676094917",
+          "text": "🌐 Open source, as always.\n\nDeepSeek-V4.1-Flash-1214 is now available on:\n\n🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n🔹 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nHappy building! 🐳\n\n5/5",
+          "created_at": "Mon Dec 14 12:28:39 +0000 2026",
+          "likes": 8047,
+          "reposts": 727,
+          "replies": 208,
+          "views": 592575
+        },
+        {
+          "id": "2121247896918253875",
+          "url": "https://x.com/deepseek_ai/status/2121247896918253875",
+          "text": "🚀 The full DeepSeek App experience, now via API\n\nSearch, files, links, safety, and voice. The capabilities behind the DeepSeek App are now available through the DeepSeek API.\nEnable built-in features with a few parameters, or call standalone APIs such as OCR, ASR, and TTS. Build richer conversations or recreate the full DeepSeek App in your own application.\n\nTry our open-source frontend demo, with support for importing DeepSeek conversation history.\n\n🔗 Demo: https://cdn.deepseek.com/chat-demo\n📦 Code: https://github.com/deepseek-ai/chat-demo\n📖 Details: https://api-docs.deepseek.com/guides/build_a_chatbot\n\n1/4",
+          "created_at": "Fri Nov 13 14:24:44 +0000 2026",
+          "likes": 12625,
+          "reposts": 1273,
+          "replies": 634,
+          "views": 1551808
+        },
+        {
+          "id": "2121247903603941471",
+          "url": "https://x.com/deepseek_ai/status/2121247903603941471",
+          "text": "💰 API pricing\n\nExtended capabilities incur tool usage fees in addition to standard token charges.\nSee the tool pricing breakdown below.\n\n3/4",
+          "created_at": "Fri Nov 13 14:24:45 +0000 2026",
+          "likes": 700,
+          "reposts": 39,
+          "replies": 18,
+          "views": 136850
+        },
+        {
+          "id": "2121247907076813077",
+          "url": "https://x.com/deepseek_ai/status/2121247907076813077",
+          "text": "🌱 More possibilities, ready to build\n\nThe DeepSeek App is just one way to interact with AI. Its capabilities are now yours to call and combine freely. Spend less time rebuilding the basics and more time creating something new.\n\nBuild with DeepSeek. Let your imagination lead.\n\n4/4",
+          "created_at": "Fri Nov 13 14:24:46 +0000 2026",
+          "likes": 412,
+          "reposts": 14,
+          "replies": 11,
+          "views": 88458
+        },
+        {
+          "id": "2117256196227019194",
+          "url": "https://x.com/DeepSeekHarness/status/2117256196227019194",
+          "text": "Your Harness. You Define It.\n\nMeet Creator Mode in DeepSeek Harness. \n\nTurn ideas into plugins that you can use, from a design workspace to a sandbox game or a 3D LLM visualizer. \n\nWhat will you create?",
+          "created_at": "Mon Nov 02 14:03:08 +0000 2026",
+          "likes": 25335,
+          "reposts": 2105,
+          "replies": 771,
+          "views": 2630574
+        },
+        {
+          "id": "2116857257245987236",
+          "url": "https://x.com/DeepSeekHarness/status/2116857257245987236",
+          "text": "https://x.com/i/article/2116829218935857152",
+          "created_at": "Sun Nov 01 11:37:54 +0000 2026",
+          "likes": 13819,
+          "reposts": 1719,
+          "replies": 511,
+          "views": 3407668
+        },
+        {
+          "id": "2112476496283775135",
+          "url": "https://x.com/deepseek_ai/status/2112476496283775135",
+          "text": "🚀 Introducing DeepInfer, our in-house inference framework, now fully open source!\n\nPowering DeepSeek-V4.1-Flash at scale with high throughput and low latency. We’re sharing our production stack to help the community lower compute costs, reduce energy use, and make AI more affordable.\n\n🔗 http://github.com/deepseek-ai/DeepInfer\n\n1/4",
+          "created_at": "Tue Oct 20 09:30:19 +0000 2026",
+          "likes": 43920,
+          "reposts": 4899,
+          "replies": 1782,
+          "views": 7355884
+        },
+        {
+          "id": "2112476501065286085",
+          "url": "https://x.com/deepseek_ai/status/2112476501065286085",
+          "text": "🛠️ Also open-sourcing deepseek-recipe\n\nOur production token encoding & decoding component, aligned with the processing logic behind the official DeepSeek API to bring the same API behavior to community deployments.\n\n🔗 http://github.com/deepseek-ai/deepseek-recipe\n\n3/4",
+          "created_at": "Tue Oct 20 09:30:20 +0000 2026",
+          "likes": 2169,
+          "reposts": 83,
+          "replies": 17,
+          "views": 345690
+        },
+        {
+          "id": "2112476503673864665",
+          "url": "https://x.com/deepseek_ai/status/2112476503673864665",
+          "text": "🌍 Open models. Open kernels. Open inference.\n\nFrom private deployments to public clouds, we’ll keep working with the community to make large-scale inference more efficient.\n\nExplore the code, contribute, and build with us!\n\n4/4",
+          "created_at": "Tue Oct 20 09:30:21 +0000 2026",
+          "likes": 3045,
+          "reposts": 94,
+          "replies": 28,
+          "views": 349175
+        },
+        {
+          "id": "2111375640717033777",
+          "url": "https://x.com/deepseek_ai/status/2111375640717033777",
+          "text": "🚀 DeepSeek-V4.1-Flash-1017 is here!\n\nStronger benchmark performance, faster task completion, and shorter outputs than the previous version—a Pareto improvement in performance and cost. Now live on our website, app, and API.\n\n🛠️ Optimized for @DeepSeekHarness, Tencent CodeBuddy, WorkBuddy, and more. Upgrade to DeepSeek Harness v0.2.1-rc.1 or later for the best experience with the new model.\n\n1/4",
+          "created_at": "Sat Oct 17 08:35:54 +0000 2026",
+          "likes": 37087,
+          "reposts": 4099,
+          "replies": 1621,
+          "views": 8599641
+        },
+        {
+          "id": "2111375650414309859",
+          "url": "https://x.com/deepseek_ai/status/2111375650414309859",
+          "text": "🔍 Search & Fetch APIs are now open to everyone!\n\nPowered by our in-house search engine, serving hundreds of millions of requests daily worldwide.\n\n💰 Each endpoint: $0.75 per 1,000 calls.\n📖 Docs: https://api-docs.deepseek.com/guides/search\n📌 Search & Fetch calls via server-side tools in DeepSeek Harness, Claude Code, and Codex are currently free for DeepSeek API users. Billing starts Oct 31, 2026, at 16:00 UTC.\n\n3/4",
+          "created_at": "Sat Oct 17 08:35:57 +0000 2026",
+          "likes": 3477,
+          "reposts": 249,
+          "replies": 101,
+          "views": 1006144
+        },
+        {
+          "id": "2111375653069259247",
+          "url": "https://x.com/deepseek_ai/status/2111375653069259247",
+          "text": "🔓 Open-source release\n\nGet DeepSeek-V4.1-Flash-1017:\n🤗 Hugging Face: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017\n🔗 ModelScope: https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017\n\n4/4",
+          "created_at": "Sat Oct 17 08:35:57 +0000 2026",
+          "likes": 2926,
+          "reposts": 226,
+          "replies": 50,
+          "views": 353937
+        },
+        {
+          "id": "2105915715241062644",
+          "url": "https://x.com/deepseek_ai/status/2105915715241062644",
+          "text": "Please check out @DeepSeekHarness. We just released packaged desktop versions for macOS and Windows; Linux users can get it from the @​deepseek-ai/dsh package on npm. https://deepseek.com/harness",
+          "created_at": "Fri Oct 02 07:00:07 +0000 2026",
+          "likes": 5000,
+          "reposts": 382,
+          "replies": 293,
+          "views": 653403
+        }
+      ],
+      "profile": {
+        "screen_name": "deepseek_ai",
+        "name": "DeepSeek",
+        "followers": 1268517,
+        "following": 1,
+        "tweets": 203,
+        "media_count": 122,
+        "description": "Unravel the mystery of AGI with curiosity. Answer the essential question with long-termism."
+      },
+      "errors": []
+    }
+  ]
+}
